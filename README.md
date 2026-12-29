@@ -210,3 +210,9 @@ Para acesso externo, coloque um proxy com HTTPS à frente da aplicação, ajuste
 Crie usuários de consulta sem `is_staff`; operadores possuem `is_staff`; apenas superusuários devem administrar contas. Os operadores desta versão têm acesso à rede inteira. Isolamento de acesso por provedor, faturamento, SNMP, coleta periódica, descoberta agendada, desprovisionamento e suporte físico a outros fabricantes ficam para próximas etapas.
 
 Faça backup consistente de SQLite (API de backup ou serviço parado), do arquivo de chaves e de `known_hosts`, protegendo esses materiais. Nunca copie um banco em escrita sem garantir consistência. As chaves de configuração e as senhas não fazem parte dos arquivos distribuídos no repositório.
+
+## Manutenção e governança
+
+Adriano de Lima Alves (@adrianoMe98) — desenvolvedor responsável pelas contribuições próprias e mantenedor deste repositório. Desenvolvimento assistido por IA, sob supervisão humana. Os direitos e créditos de terceiros são preservados.
+
+Consulte [instruções de desenvolvimento](AGENTS.md), [conformidade](COMPLIANCE.md), [segurança](SECURITY.md), [requisitos de privacidade](PRIVACY.md) e [contribuição](CONTRIBUTING.md). Essas políticas orientam o desenvolvimento; não constituem garantia ou certificação de conformidade legal.
